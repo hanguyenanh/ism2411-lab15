@@ -169,7 +169,7 @@ print(f"{highest_aov['region']} has the highest average "
 # The North has the highest average order value of $454.00.
 
 # Question 1: I think someone who has never seen the dataset could understand the main findings because each chart has a clear title, axis labels, and an appropriate chart type.
-# Sorting the bar charts from highest to lowest also makes comparisions easier. However, adding data labels to the bar charts could help readers identify the exact values more quickly.
+# Sorting the bar charts from highest to lowest also makes comparisons easier. However, adding data labels to the bar charts could help readers identify the exact values more quickly.
 
 # Question 2:
 # Q1: The South region generated $605,454.95 in revenue, which was 28.61% above the regional average.
